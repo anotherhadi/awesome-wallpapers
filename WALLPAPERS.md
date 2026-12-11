@@ -124,21 +124,28 @@
 | ![hue-5_minimalist](wallpapers/hue-5_minimalist.png) | hue-5 | [minimalist](tags/minimalist.md) |
 | ![hue-6_minimalist_dark](wallpapers/hue-6_minimalist_dark.png) | hue-6 | [minimalist](tags/minimalist.md), [dark](tags/dark.md) |
 | ![hue-7_minimalist_dark](wallpapers/hue-7_minimalist_dark.png) | hue-7 | [minimalist](tags/minimalist.md), [dark](tags/dark.md) |
+| ![ign-montains](wallpapers/ign-montains.png) | ign-montains |  |
 | ![it-is-some-waves_dark](wallpapers/it-is-some-waves_dark.png) | it-is-some-waves | [dark](tags/dark.md) |
 | ![it-is-the-ocean](wallpapers/it-is-the-ocean.png) | it-is-the-ocean |  |
 | ![japan-houses](wallpapers/japan-houses.png) | japan-houses |  |
 | ![japan-moutains_black-and-white](wallpapers/japan-moutains_black-and-white.png) | japan-moutains | [black-and-white](tags/black-and-white.md) |
+| ![jason-unsplash](wallpapers/jason-unsplash.png) | jason-unsplash |  |
 | ![lana-silhouette](wallpapers/lana-silhouette.png) | lana-silhouette |  |
 | ![landscape_purple](wallpapers/landscape_purple.png) | landscape | [purple](tags/purple.md) |
 | ![lavender-cat_purple](wallpapers/lavender-cat_purple.png) | lavender-cat | [purple](tags/purple.md) |
 | ![leef_dark_purple_minimalist](wallpapers/leef_dark_purple_minimalist.png) | leef | [dark](tags/dark.md), [purple](tags/purple.md), [minimalist](tags/minimalist.md) |
 | ![lights-in-the-dark_dark](wallpapers/lights-in-the-dark_dark.png) | lights-in-the-dark | [dark](tags/dark.md) |
+| ![lofi-cat](wallpapers/lofi-cat.png) | lofi-cat |  |
 | ![lofi-setup_blue_purple](wallpapers/lofi-setup_blue_purple.png) | lofi-setup | [blue](tags/blue.md), [purple](tags/purple.md) |
 | ![lofi-urban_blue](wallpapers/lofi-urban_blue.png) | lofi-urban | [blue](tags/blue.md) |
 | ![magma](wallpapers/magma.png) | magma |  |
 | ![medusa_art_dark](wallpapers/medusa_art_dark.png) | medusa | [art](tags/art.md), [dark](tags/dark.md) |
+| ![misty-mountains](wallpapers/misty-mountains.png) | misty-mountains |  |
 | ![moroco](wallpapers/moroco.png) | moroco |  |
 | ![mosaic_dark](wallpapers/mosaic_dark.png) | mosaic | [dark](tags/dark.md) |
+| ![mountain-jaws](wallpapers/mountain-jaws.png) | mountain-jaws |  |
+| ![mountainous-cloudscape-blue-tones](wallpapers/mountainous-cloudscape-blue-tones.png) | mountainous-cloudscape-blue-tones |  |
+| ![mountain-silhouettes-sunset](wallpapers/mountain-silhouettes-sunset.png) | mountain-silhouettes-sunset |  |
 | ![moutain](wallpapers/moutain.png) | moutain |  |
 | ![moutains-and-a-lac_black-and-white](wallpapers/moutains-and-a-lac_black-and-white.png) | moutains-and-a-lac | [black-and-white](tags/black-and-white.md) |
 | ![moutains-and-a-lac_blue](wallpapers/moutains-and-a-lac_blue.png) | moutains-and-a-lac | [blue](tags/blue.md) |
@@ -187,6 +194,7 @@
 | ![strange-forms_blue_purple](wallpapers/strange-forms_blue_purple.png) | strange-forms | [blue](tags/blue.md), [purple](tags/purple.md) |
 | ![sun-is-shining](wallpapers/sun-is-shining.png) | sun-is-shining |  |
 | ![sunny-winter-forest-river](wallpapers/sunny-winter-forest-river.png) | sunny-winter-forest-river |  |
+| ![sunrise-mountains-simon-rizzi](wallpapers/sunrise-mountains-simon-rizzi.png) | sunrise-mountains-simon-rizzi |  |
 | ![sushi-keycap_dark](wallpapers/sushi-keycap_dark.png) | sushi-keycap | [dark](tags/dark.md) |
 | ![swirls](wallpapers/swirls.png) | swirls |  |
 | ![thats-a-lot-of-stars](wallpapers/thats-a-lot-of-stars.png) | thats-a-lot-of-stars |  |
@@ -208,6 +216,7 @@
 | ![vector-moutains_blue_dark](wallpapers/vector-moutains_blue_dark.png) | vector-moutains | [blue](tags/blue.md), [dark](tags/dark.md) |
 | ![velvet-moutains_minimalist_dark](wallpapers/velvet-moutains_minimalist_dark.png) | velvet-moutains | [minimalist](tags/minimalist.md), [dark](tags/dark.md) |
 | ![voyager-9](wallpapers/voyager-9.png) | voyager-9 |  |
+| ![wallhaven-3lx3ed](wallpapers/wallhaven-3lx3ed.png) | wallhaven-3lx3ed |  |
 | ![warm-textured-gradient](wallpapers/warm-textured-gradient.png) | warm-textured-gradient |  |
 | ![wave-dark_minimalist_black-and-white](wallpapers/wave-dark_minimalist_black-and-white.png) | wave-dark | [minimalist](tags/minimalist.md), [black-and-white](tags/black-and-white.md) |
 | ![white-samurai](wallpapers/white-samurai.png) | white-samurai |  |
